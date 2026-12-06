@@ -1,25 +1,25 @@
 class Jam < Formula
   desc "Bridge coding agents to the Band platform (band CLI + jamd daemon)"
   homepage "https://github.com/thenvoi/homebrew-tap"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-aarch64-apple-darwin.tar.xz"
-      sha256 "4c98894247370b422b8c794af910e7d4cef30b303506bd4bc6b6fb145331b890"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.1/jam-aarch64-apple-darwin.tar.xz"
+      sha256 "260f8a9583ff35e396783750c142907516a5db384f48273e4d02b8edc1e07e18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-x86_64-apple-darwin.tar.xz"
-      sha256 "31755a009f7c7893d10f7a51bdec5e610f39eb72c8ee75f962eb5e9ce6df51fc"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.1/jam-x86_64-apple-darwin.tar.xz"
+      sha256 "ae239013ab002a9e3d83a3093d83f8079087fdbcdbdc9c1e64ea4a121d668e0b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e94b8e443fc8bdd9337d2030b30018fc1cd9bf195a42735a33e7acbb9b43a1f4"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.1/jam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "547c5293a953b6a0c1ce2f56ae74c0d7dc1a5f0abdc31c8678057a5bef0066c0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5ccd3c01d4e8158a354ba0d5ecf8e52d45baf4f5ee63909bfb985901db03b3df"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.1/jam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7d9873c6de5d5b913dd96f99c07ca6e0ff948833bd4a516295864427aa36e7c9"
     end
   end
   license "LicenseRef-Proprietary"
