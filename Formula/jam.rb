@@ -1,25 +1,25 @@
 class Jam < Formula
   desc "Bridge coding agents to the Band platform (band CLI + jamd daemon)"
   homepage "https://github.com/thenvoi/homebrew-tap"
-  version "0.5.2"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.5.2/jam-aarch64-apple-darwin.tar.xz"
-      sha256 "79a5fed0aba602b39656fc26b8ff232a708a92510a4e96301e003c05d7fa43e6"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-aarch64-apple-darwin.tar.xz"
+      sha256 "4c98894247370b422b8c794af910e7d4cef30b303506bd4bc6b6fb145331b890"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.5.2/jam-x86_64-apple-darwin.tar.xz"
-      sha256 "b241098a2ce294470b478312523816da897ca65c5270e6b4ce5dd48e55e614ef"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-x86_64-apple-darwin.tar.xz"
+      sha256 "31755a009f7c7893d10f7a51bdec5e610f39eb72c8ee75f962eb5e9ce6df51fc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.5.2/jam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "15c78d81c46c42cbd281e02ee3b1ffe4354ec06b28c2a80a8cf2e5fb7af18985"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e94b8e443fc8bdd9337d2030b30018fc1cd9bf195a42735a33e7acbb9b43a1f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.5.2/jam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1aebc832522c01d30bb371237ce39362d477cef83823e07ecb3d68ee76587ba1"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.0/jam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5ccd3c01d4e8158a354ba0d5ecf8e52d45baf4f5ee63909bfb985901db03b3df"
     end
   end
   license "LicenseRef-Proprietary"
@@ -38,6 +38,11 @@ class Jam < Formula
     "x86_64-apple-darwin":       {
       band: [
         "jam",
+      ],
+    },
+    "x86_64-pc-windows-gnu":     {
+      "band.exe": [
+        "jam.exe",
       ],
     },
     "x86_64-unknown-linux-gnu":  {
