@@ -1,25 +1,25 @@
 class Jam < Formula
   desc "Bridge coding agents to the Band platform (band CLI + jamd daemon)"
   homepage "https://github.com/thenvoi/homebrew-tap"
-  version "0.6.3"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.3/jam-aarch64-apple-darwin.tar.xz"
-      sha256 "04a933d9e5fb326dc5388d13e1d724e6bbcb731146e4f94ccda0998d9d844bc9"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.7.0/jam-aarch64-apple-darwin.tar.xz"
+      sha256 "a658748ccc8b9913a75c675b441ede8fe91afa25e75cf2b2feb55e2a687d6861"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.3/jam-x86_64-apple-darwin.tar.xz"
-      sha256 "2bd1e81335fc90af21f4eb160388b6f5039b7c002f168a6e754a20cecbec3f96"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.7.0/jam-x86_64-apple-darwin.tar.xz"
+      sha256 "1b038704ccb7b43697ecd882d1f41b17170589b20231f29e06482da4702e50d4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.3/jam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e0b702938e198ee6b107f6022c9ca353caabc3141ca89078c70975a086bdefdd"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.7.0/jam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0719c450e3d7056217ef5df61cadec3ebff2f13d4e887525fedacf0ff10f50f2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.6.3/jam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b2e7ae0e6fe01af0121cf56635ad8d00a8ae55227e35a2ad526c876088e1d818"
+      url "https://github.com/thenvoi/homebrew-tap/releases/download/v0.7.0/jam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3f707b633f5328f26d9a9fac0e30dc4f8b73d92adb602677bccde4df6570ab2a"
     end
   end
   license "LicenseRef-Proprietary"
@@ -69,7 +69,8 @@ class Jam < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "band", "jamd"
+      bin.install "band", "jamd", "jam-provider-exe", "jam-provider-lima", "jam-provider-daytona",
+"jam-provider-maritime"
     end
     if OS.mac? && Hardware::CPU.intel?
       bin.install "band", "jamd"
